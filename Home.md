@@ -40,7 +40,7 @@
 
 ## 2.3 功能
 - 用户认证（邮箱注册，**微信**，**Google 账户**, Github）
-- 支付渠道（**支付宝**，微信，信用卡，Paypal），可以考虑使用 [stripe](https://stripe.com/en-sg/pricing) 统一支付平台
+- 支付渠道（支付宝，微信，信用卡，Paypal），可以考虑使用 [stripe](https://stripe.com/en-sg/pricing) 统一支付平台
 - 后台管理
   - **用户管理**
   - 用户统计信息
