@@ -20,7 +20,7 @@
 - TypeScript
 
 ## 1.4 任务
-- 使用 React + TypeScript 实现最基本的文本视频总结 Demo 功能
+- 使用 React + TypeScript 实现最基本的文本视频总结 Demo 功能，和 OpenAI 对接
 - 研究能否通过统一的代码实现 Chrome, Firefox, Safari, Edge, Opear 的插件开发
 
 ## 1.5 资料
