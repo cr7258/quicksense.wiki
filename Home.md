@@ -74,3 +74,9 @@
 ## 3.4 任务（王京）
 - 完成后台管理页面和用户管理页面，在 Vercel 上跑通部署流程。
 - 尽量找现成的基于 react 框架的前端项目进行修改
+
+
+## 代码仓库
+- [quicksense](https://github.com/cr7258/quicksense)
+- [quicksense-frontend]
+- [quicksense-backend]
