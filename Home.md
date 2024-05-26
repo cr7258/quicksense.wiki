@@ -20,8 +20,10 @@
 - TypeScript
 
 ## 1.4 任务
-- 使用 React + TypeScript 实现最基本的文本视频总结 Demo 功能，和 OpenAI 对接
+- 使用 React + TypeScript 实现最基本的文本视频总结 Demo 功能，和 Azure OpenAI 对接
 - 研究能否通过统一的代码实现 Chrome, Firefox, Safari, Edge, Opear 的插件开发
+- https://github.com/songquanpeng/one-api
+- https://github.com/alibaba/higress/issues/940
 
 ## 1.5 资料
 - [React & TypeScript Chrome Extension Development](https://www.udemy.com/course/chrome-extension/learn/lecture/25575804)
