@@ -23,6 +23,10 @@
 - 使用 React + TypeScript 实现最基本的文本视频总结 Demo 功能
 - 研究能否通过统一的代码实现 Chrome, Firefox, Safari, Edge, Opear 的插件开发
 
+## 1.5 资料
+- [React & TypeScript Chrome Extension Development](https://www.udemy.com/course/chrome-extension/learn/lecture/25575804)
+
+
 # 2 后端
 参考 https://notegpt.io/
 
