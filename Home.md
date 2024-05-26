@@ -1,0 +1,68 @@
+# 1 文本视频总结插件
+## 1.1 参考项目
+- [Glarity](https://glarity.app/)
+  - 代码开源（React + Typescript）: https://github.com/sparticleinc/chatgpt-google-summary-extension
+  - [Update history](https://blog.glarity.app/getting-started/update-history)
+- [NoteGPT](https://notegpt.io/)
+
+## 1.2 功能
+- **网页文本总结**
+- **视频总结（Youtube, Bilibili）**
+- **提问**
+- **选中文本内容进行总结、提问**
+- 点击总结的内容跳转到视频对应的部分
+- 思维导图
+- 保存总结的内容（到笔记软件 Notion, Obsidian）或者保存到用户的 workspace。
+- 翻译
+
+## 1.3 技术栈
+- React
+- TypeScript
+
+## 1.4 任务
+- 使用 React + TypeScript 实现最基本的文本视频总结 Demo 功能
+- 研究能否通过统一的代码实现 Chrome, Firefox, Safari, Edge, Opear 的插件开发
+
+# 2 后端
+参考 https://notegpt.io/
+
+## 2.1 技术栈
+- SpringBoot
+
+## 2.2 部署
+  - 数据库 [TiDB Cloud](https://tidbcloud.com/), Pay as you go
+  - Heroku：参考 [Deploying Spring Boot Applications to Heroku](https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku#creating-a-spring-boot-app)
+  - 域名
+
+## 2.3 功能
+- 用户认证（邮箱注册，**微信**，**Google 账户**, Github）
+- 用户数据
+- 支付渠道（**支付宝**，微信，信用卡，Paypal），可以考虑使用 [stripe](https://stripe.com/en-sg/pricing) 统一支付平台
+- 后台管理
+  - 用户管理
+  - 用户统计信息
+- 用户界面
+  - 订阅信息
+  - 邀请码
+
+## 2.4 任务
+- 
+
+# 3 前端
+
+## 3.1 技术栈
+- React
+- TypeScript
+
+## 3.2 部署
+- Verce：参考 [Create React App on Vercel](https://vercel.com/docs/frameworks/create-react-app)
+
+## 3.3 功能
+- **后台管理页面**
+- **用户界面**
+- **首页（内容展示，价格，订阅）**
+- 使用文档
+- Blog
+
+## 3.4 任务
+
