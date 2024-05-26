@@ -60,7 +60,7 @@
 - TypeScript
 
 ## 3.2 部署
-- Verce：参考 [Create React App on Vercel](https://vercel.com/docs/frameworks/create-react-app)
+- Vercel：参考 [Create React App on Vercel](https://vercel.com/docs/frameworks/create-react-app)
 
 ## 3.3 功能
 - **后台管理页面**
