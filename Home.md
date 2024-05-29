@@ -64,7 +64,7 @@
 - 在 Heroku 上跑通部署流程
 
 程治玮
-- 域名 
+- 域名: [quicksense.pro](https://console.cloud.tencent.com/domain/all-domain/manage/domain-m7b2tuwq/basicinfo)
 - 数据库
 
 # 3 前端
@@ -92,4 +92,4 @@
 # 4 代码仓库
 - [quicksense](https://github.com/cr7258/quicksense)
 - [quicksense-frontend]
-- [quicksense-backend]
+- [quicksense-backend](https://github.com/cr7258/quicksense-backend)
