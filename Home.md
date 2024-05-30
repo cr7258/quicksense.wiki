@@ -39,7 +39,7 @@
 
 ## 2.2 部署
   - 数据库 [TiDB Cloud](https://tidbcloud.com/), Pay as you go
-  - Heroku：参考 [Deploying Spring Boot Applications to Heroku](https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku#creating-a-spring-boot-app)
+  - Heroku：参考 [GitHub Integration (Heroku GitHub Deploys)](https://devcenter.heroku.com/articles/github-integration), [Deploying Spring Boot Applications to Heroku](https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku#creating-a-spring-boot-app)
   - 域名
 
 ## 2.3 功能
